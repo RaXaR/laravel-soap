@@ -100,7 +100,7 @@ class SoapWrapper
    * @return mixed
    * @throws ServiceNotFound
    */
-    public function client($name, Closure $closure = null)
+    public function client($name, ?Closure $closure = null)
     {
         if ($this->has($name)) {
             /** @var Service $service */
